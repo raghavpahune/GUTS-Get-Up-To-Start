@@ -1,0 +1,8 @@
+{
+  "name": "GUTS - Get Up To Start",
+  "description": "A militant anti-procrastination app that uses hardcore alarms, vigilance tests, and AI motivation to force real-world action.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
